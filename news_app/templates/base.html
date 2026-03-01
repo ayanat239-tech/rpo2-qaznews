@@ -1,0 +1,64 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+    <header>
+
+    <div class="primary-header">
+        <div class="container">
+            <nav class="nav-social">
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">FAQ</a>
+                <a href="#">Contact us</a>
+            </nav>
+
+            <nav class="nav-icons">
+                <a href="#"><img src="{% static 'img/threads.svg' %}" alt=""></a>
+                <a href="#"><img src="{% static 'img/telegram.svg' %}" alt=""></a>
+                <a href="#"><img src="{% static 'img/insta.svg' %}" alt=""></a>
+            </nav>
+        </div>
+    </div>
+
+    <div class="secondary-header">
+        <div class="container">
+            <a href="#"><img src="{% static 'img/user.svg' %}" alt=""><span>Login</span></a>
+            <a href="#" class="logo"><img src="{% static 'img/QAZNEWS.svg' %}" alt=""></a>
+            <a href="#"><img src="{% static 'img/phone.svg' %}" alt=""><span>+7 777 123 45 67</span></a>
+        </div>
+    </div>
+
+    <div class="third-header">
+        <div class="container">
+            <nav>
+                <a href="#">All news</a>
+                <a href="#">Posts</a>
+
+            </nav>
+            <a href="#"><img src="{% static 'img/search.svg.svg' %}" alt=""><span>Search</span></a>
+        </div>
+    </div>
+
+</header>
+
+
+    <main class="container">
+        {% block content %}
+        {% endblock %}
+    </main>
+
+
+    <footer class="footer container">
+        <a href="#"><img src="{% static 'img/QAZNEWS (1).svg' %}" alt=""></a>
+        <p>TOO Qaznews 2026, All rights reserved.</p>
+    </footer>
+</body>
+</html>
